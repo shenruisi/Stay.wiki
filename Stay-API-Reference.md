@@ -6,26 +6,26 @@ This section is a brief description of Stay API, Each script is treated as runni
 [**GM_log(message)**](GM_log)  
 Print a message on the Stay popup view console.
 
-[**GM_setValue(key, value)**]()  
+[**GM_setValue(key, value)**](GM_setValue)  
 Permanently stores a value under a key.
 
-[**GM.setValue(key, value)**]()  
+[**GM.setValue(key, value)**](GM.setVAlue)  
 Permanently stores a value under a key. (async)
 
-[**GM_getValue(key)**]()  
+[**GM_getValue(key)**](GM_getValue)  
 Retrieves a stored value for a key.
 
-[**GM.getValue(key)**]()  
+[**GM.getValue(key)**](GM.getValue)  
 Retrieves a stored value for a key. (async)
 
-[**GM_deleteValue(key)**]()  
+[**GM_deleteValue(key)**](GM_deleteValue)  
 Deletes a value was previously set.
 
-[**GM.deleteValue(key)**]()  
+[**GM.deleteValue(key)**](GM.deleteValue)  
 Deletes a value was previously set. (async)
 
-[**GM_listValues()**]()  
+[**GM_listValues()**](GM_listValues)  
 Retrieves an array of stored key value pairs.
 
-[**GM.listValues()**]()  
-Retrieves an array of stored key value pairs. (async)
+[**GM.listValues()**](GM.listVAlues)  
+Retrieves an array of stored key and value pairs. (async)
