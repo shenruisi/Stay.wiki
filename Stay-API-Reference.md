@@ -27,5 +27,5 @@ Deletes a value was previously set. (async)
 [**GM_listValues()**](GM_listValues)  
 Retrieves an array of stored key value pairs.
 
-[**GM.listValues()**](GM.listVAlues)  
+[**GM.listValues()**](GM.listValues)  
 Retrieves an array of stored key and value pairs. (async)
