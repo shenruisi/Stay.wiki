@@ -3,7 +3,7 @@ This section is a brief description of Stay API, Each script is treated as runni
 ## Tampermonkey API
 > Now Stay(since Stay²) supported GM_/GM. API as below.
 
-[**GM_log(message)**]()  
+[**GM_log(message)**](GM_log)  
 Print a message on the Stay popup view console.
 
 [**GM_setValue(key, value)**]()  
