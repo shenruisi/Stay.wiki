@@ -1,4 +1,4 @@
-This wiki is primarily aimed at developer building or making contributions to Stay².
+This wiki is primarily aimed at developer building or making contributions to Stay.
 
 # Table of content
-- [Stay² API Reference(中文)](Stay²-API-Reference(中文))
+- [Stay API Reference(中文)](Stay-API-Reference)
