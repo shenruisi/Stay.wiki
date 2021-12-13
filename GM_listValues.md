@@ -8,10 +8,10 @@ GM_listValues()
 ```
 
 ## Return Value
-A javascript array
+A javascript map.
 
 ## Example
 ```javascript
 let values = GM_listValues()
-//[{name:"stay"},{version:"2.0.0"}]
+//{name:"stay",version:"2.0.0"}
 ```
