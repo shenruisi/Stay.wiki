@@ -8,7 +8,7 @@ GM.listValues()
 ```
 ## Parameters
 **key**   
-A javascript array
+A javascript map.
 
 ## Return Value
 [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
