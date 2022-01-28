@@ -30,4 +30,8 @@ Retrieves an array of stored key value pairs.
 [**GM.listValues()**](GM.listValues)  
 Retrieves an array of stored key and value pairs. (async)
 
-[**GM.registerMenuCommand( caption, commandFunc, accessKey )**](GM.registerMenuCommand( caption, commandFunc, accessKey ))  
+[**GM.registerMenuCommand(caption, commandFunc, accessKey)**](GM.registerMenuCommand)     
+This method allows user scripts to add an item to the Stay settings menu.
+
+[**GM_registerMenuCommand(caption, commandFunc, accessKey)**](GM_registerMenuCommand)   
+This method allows user scripts to add an item to the Stay settings menu.
