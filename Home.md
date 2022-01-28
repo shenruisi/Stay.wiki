@@ -2,4 +2,4 @@ This wiki is primarily aimed at developer building or making contributions to St
 
 # Table of content
 - [Stay API Reference](Stay-API-Reference)
-- [Supported userscript header]
+- [Supported userscript header](Supported-userscript-header)
