@@ -29,3 +29,5 @@ Retrieves an array of stored key value pairs.
 
 [**GM.listValues()**](GM.listValues)  
 Retrieves an array of stored key and value pairs. (async)
+
+[**GM.registerMenuCommand( caption, commandFunc, accessKey )**](GM.registerMenuCommand( caption, commandFunc, accessKey ))  
