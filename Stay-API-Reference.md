@@ -35,3 +35,6 @@ This method allows user scripts to add an item to the Stay settings menu.
 
 [**GM_registerMenuCommand(caption, commandFunc, accessKey)**](GM_registerMenuCommand)   
 This method allows user scripts to add an item to the Stay settings menu.
+
+[**GM_addStyle(css)**](GM_addStyle)   
+This method adds a string of CSS to the document.
